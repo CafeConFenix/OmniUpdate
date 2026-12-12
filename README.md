@@ -49,7 +49,7 @@ OmniUpdate starts in your Windows language (Spanish or English). Switch any time
 
 ## Build from source
 
-Needs [Go](https://go.dev/dl/) 1.24+. The build cross-compiles, so it works from Windows, Linux or macOS:
+Needs [Go](https://go.dev/dl/) 1.26+ (the version declared in `go.mod`). The build cross-compiles, so it works from Windows, Linux or macOS:
 
 ```bash
 ./build.sh 1.2.1        # → dist/OmniUpdate.exe and dist/OmniUpdate-Setup.exe
