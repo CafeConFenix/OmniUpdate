@@ -3,6 +3,12 @@
 <p align="center"><b>One window to find and fix everything that is out of date on a Windows PC:<br>drivers, programs, Windows, plugins, GitHub apps and Git repositories.</b></p>
 <p align="center">Bilingual interface: English · Español</p>
 
+<p align="center">
+  <a href="https://github.com/CafeConFenix/OmniUpdate/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/CafeConFenix/OmniUpdate?label=latest%20release"></a>
+  <img alt="Downloads" src="https://img.shields.io/github/downloads/CafeConFenix/OmniUpdate/total?label=downloads">
+  <img alt="Stars" src="https://img.shields.io/github/stars/CafeConFenix/OmniUpdate?style=flat&label=stars">
+</p>
+
 <p align="center"><img src="docs/img/results-en.png" width="760" alt="OmniUpdate results screen"></p>
 
 ## Why
