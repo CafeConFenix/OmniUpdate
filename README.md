@@ -11,6 +11,18 @@
 
 <p align="center"><img src="docs/img/results-en.png" width="760" alt="OmniUpdate results screen"></p>
 
+## See it in action
+
+A quick look at the real Windows app, from opening it to choosing updates:
+
+<p align="center"><b>1. Welcome</b><br><img src="docs/img/welcome-en.png" width="720" alt="OmniUpdate welcome screen"></p>
+
+<p align="center"><b>2. Scan</b><br><img src="docs/img/scanning-en.png" width="720" alt="OmniUpdate scanning Windows for available updates"></p>
+
+<p align="center"><b>3. Review and choose</b><br><img src="docs/img/results-en.png" width="720" alt="OmniUpdate results screen with updates to review"></p>
+
+The interface is also available in Spanish; see the [Spanish screenshots](docs/img/).
+
 ## Why
 
 Windows Update only covers a part of what a PC needs. OmniUpdate scans the whole machine, shows **only what is wrong** in a simple list, and lets you tick what you want (or press **Select all**) and install it. It does the downloading and installing by itself: you are never sent to a vendor website.
