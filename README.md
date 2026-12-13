@@ -44,8 +44,8 @@ Everything runs without windows or prompts, a restore point is created before dr
 
 ## Install
 
-1. Download **`OmniUpdate-Setup.exe`** from the [GitHub Releases](https://github.com/CafeConFenix/OmniUpdate/releases/latest) page.
-2. Double-click it. It asks for administrator permission, installs to *Program Files*, and creates the Start-menu and desktop shortcuts. Older "Actualizador PC" versions are removed.
+1. **[Download the installer](https://github.com/CafeConFenix/OmniUpdate/releases/latest/download/OmniUpdate-Setup.exe)** (`OmniUpdate-Setup.exe`). Prefer a portable copy? [Download `OmniUpdate.exe`](https://github.com/CafeConFenix/OmniUpdate/releases/latest/download/OmniUpdate.exe). Both links always point to the latest release.
+2. Double-click the installer. It asks for administrator permission, installs to *Program Files*, and creates the Start-menu and desktop shortcuts. Older "Actualizador PC" versions are removed. The portable version runs without installation.
 3. Open **OmniUpdate**, press **Check for updates**, tick what you want and press **Update selected**.
 
 Requirements: Windows 10 (1809+) or Windows 11, internet access. Uninstall from *Settings → Apps*.
