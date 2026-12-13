@@ -26,7 +26,7 @@ jobs:
           GOOS=windows GOARCH=amd64 "$(go env GOPATH)/bin/govulncheck" ./cmd/...
       - name: SHA-256
         run: cd dist && sha256sum *.exe | tee SHA256SUMS.txt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: { name: OmniUpdate-dev-build, path: dist/*, retention-days: 14 }
 
   # The Windows unit tests are required so platform-specific regressions fail CI.
