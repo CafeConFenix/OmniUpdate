@@ -29,11 +29,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: OmniUpdate-dev-build, path: dist/*, retention-days: 14 }
 
-  # Runs the unit tests on a real Windows machine. It does not block merges yet: once it has been green
-  # for a while, delete the `continue-on-error` line so that it does.
+  # The Windows unit tests are required so platform-specific regressions fail CI.
   windows:
     runs-on: windows-latest
-    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
