@@ -26,7 +26,7 @@ Everything runs without windows or prompts, a restore point is created before dr
 
 ## Install
 
-1. Download **`OmniUpdate-Setup.exe`** from the [Releases](../../releases) page.
+1. Download **`OmniUpdate-Setup.exe`** from the [GitHub Releases](https://github.com/CafeConFenix/OmniUpdate/releases/latest) page.
 2. Double-click it. It asks for administrator permission, installs to *Program Files*, and creates the Start-menu and desktop shortcuts. Older "Actualizador PC" versions are removed.
 3. Open **OmniUpdate**, press **Check for updates**, tick what you want and press **Update selected**.
 
