@@ -274,6 +274,11 @@ func (c *catalogClient) download(ctx context.Context, rawURL, dest string) error
 	if resp.StatusCode != 200 {
 		return fmt.Errorf("HTTP %d", resp.StatusCode)
 	}
+	return writeDownloadBody(resp, dest, 1<<30)
+}
+
+// writeDownloadBody persists a successful HTTP response with a strict size limit.
+func writeDownloadBody(resp *http.Response, dest string, maxBytes int64) error {
 	if err := os.MkdirAll(filepath.Dir(dest), 0o755); err != nil {
 		return err
 	}
@@ -281,10 +286,13 @@ func (c *catalogClient) download(ctx context.Context, rawURL, dest string) error
 	if err != nil {
 		return err
 	}
-	n, err := io.Copy(f, io.LimitReader(resp.Body, 1<<30))
-	f.Close()
-	if err != nil {
-		return err
+	n, copyErr := io.Copy(f, io.LimitReader(resp.Body, maxBytes))
+	closeErr := f.Close()
+	if copyErr != nil {
+		return copyErr
+	}
+	if closeErr != nil {
+		return closeErr
 	}
 	if n == 0 {
 		return terr("archivo vacío", "empty file")
