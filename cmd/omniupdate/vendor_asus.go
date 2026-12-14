@@ -69,22 +69,7 @@ func downloadAllowed(ctx context.Context, raw, dest string, allow func(string) b
 	if resp.StatusCode != 200 {
 		return fmt.Errorf("HTTP %d", resp.StatusCode)
 	}
-	if err := os.MkdirAll(filepath.Dir(dest), 0o755); err != nil {
-		return err
-	}
-	f, err := os.Create(dest)
-	if err != nil {
-		return err
-	}
-	n, err := io.Copy(f, io.LimitReader(resp.Body, 2<<30))
-	f.Close()
-	if err != nil {
-		return err
-	}
-	if n == 0 {
-		return terr("archivo vacío", "empty file")
-	}
-	return nil
+	return writeDownloadBody(resp, dest, 2<<30)
 }
 
 // ------------------------------------------------ reading the catalog
